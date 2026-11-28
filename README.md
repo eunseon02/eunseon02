@@ -7,10 +7,10 @@ Hi, I'm Eunseon Choi 👋
 My research interest mainly concerns **Robotics**, **Sensor Fusion**, and **SLAM**.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📖_Education_📖-2D333B?style=flat-square" />
+  <img src="https://img.shields.io/badge/📖_Education_📖-white?style=flat-square&color=white" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.S.-Convergence_IT_Engineering_at_POSTECH-2D333B?style=flat-square" /><br/>
-  <a href="https://github.com/cocel-postech"><img src="https://img.shields.io/badge/M.S.-Convergence_IT_Engineering_at_POSTECH_(CoCEL)-2D333B?style=flat-square" /></a>
+  <img src="https://img.shields.io/badge/B.S.-Robotics_Engineering_at_Kwangwoon_University-white?style=flat-square&color=white" /><br/>
+  <a href="https://github.com/cocel-postech"><img src="https://img.shields.io/badge/M.S.-Convergence_IT_Engineering_at_POSTECH_(CoCEL)-white?style=flat-square&color=white" /></a>
 </p>
