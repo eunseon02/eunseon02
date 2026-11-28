@@ -1,4 +1,4 @@
-# Hi, I'm Eunseon Choi 👋
+Hi, I'm Eunseon Choi 👋
 
 <p align="left">
   <a href="mailto:eunseon1003@gmail.com"><img src="https://img.shields.io/badge/Gmail-eunseon1003%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -9,29 +9,16 @@
 My research interest mainly concerns **Visual Odometry (VO)**, **Visual-Inertial Odometry (VIO)**, and **SLAM** for robust robot perception.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📖_Education_📖-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/📖_Education_📖-2D333B?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.S.-4169E1?style=for-the-badge" /><br/>
-  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/B.S.-2D333B?style=for-the-badge" /><br/>
+  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-2D333B?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/M.S.-4169E1?style=for-the-badge" /><br/>
-  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-4169E1?style=for-the-badge" /><br/>
-  <img src="https://img.shields.io/badge/-COCEL%20(Control%2C%20Optimization%2C%20and%20Cognitive%20Engineering%20Lab)-4169E1?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🚀_Tech_Stack_🚀-4169E1?style=for-the-badge" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/M.S.-2D333B?style=for-the-badge" /><br/>
+  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-2D333B?style=for-the-badge" /><br/>
+  <a href="https://github.com/cocel-postech"><img src="https://img.shields.io/badge/-CoCEL%20(Computational%20Control%20Engineering%20Lab.)-2D333B?style=for-the-badge" /></a>
 </p>
