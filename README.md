@@ -11,12 +11,6 @@ My research interest mainly concerns **Visual Odometry (VO)**, **Visual-Inertial
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.S.-2D333B?style=flat-square" /><br/>
-  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-2D333B?style=flat-square" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/M.S.-2D333B?style=flat-square" /><br/>
-  <img src="https://img.shields.io/badge/-Convergence_IT_Engineering_at_POSTECH-2D333B?style=flat-square" /><br/>
-  <a href="https://github.com/cocel-postech"><img src="https://img.shields.io/badge/-CoCEL%20(Computational%20Control%20Engineering%20Lab.)-2D333B?style=flat-square" /></a>
+  <img src="https://img.shields.io/badge/B.S.-Convergence_IT_Engineering_at_POSTECH-2D333B?style=flat-square" /><br/>
+  <a href="https://github.com/cocel-postech"><img src="https://img.shields.io/badge/M.S.-Convergence_IT_Engineering_at_POSTECH_(CoCEL)-2D333B?style=flat-square" /></a>
 </p>
