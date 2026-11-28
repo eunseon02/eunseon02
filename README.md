@@ -4,7 +4,7 @@ Hi, I'm Eunseon Choi 👋
 [![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eunseon-choi-5b9061310)
 [![Paper Badge](https://img.shields.io/badge/-IEEE%20Access-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11408136)
 
-My research interest mainly concerns **Visual Odometry (VO)**, **Visual-Inertial Odometry (VIO)**, and **SLAM** for robust robot perception.
+**Robotics** · **Sensor Fusion** · **SLAM**
 
 <p align="center">
   <img src="https://img.shields.io/badge/📖_Education_📖-2D333B?style=flat-square" />
